@@ -1,15 +1,20 @@
 {
-  "source": "https:\/\/github.com\/maden77\/musikq01",
+  "source": "https://github.com/maden77/musikq01",
   "songs": [
     {
       "title": "Lagu Minang Terbaru - Elsa Pitaloka - Anak Sipasan (Official Music Video Ramelia Musik)",
       "artist": "upload@musikq01",
-      "url": "https:\/\/raw.githubusercontent.com\/maden77\/musikq01\/main\/music\/lagu-minang-terbaru-elsa-pitaloka-anak-sipasan-official-music-video-ramelia-musik-.webm.mp4"
+      "url": "https://raw.githubusercontent.com/maden77/musikq01/main/music/lagu-minang-terbaru-elsa-pitaloka-anak-sipasan-official-music-video-ramelia-musik-.webm.mp4"
     },
     {
       "title": "Raiso Ngapusi - Tekomlaku Ft Ervinsof",
       "artist": "musikq01",
-      "url": "https:\/\/raw.githubusercontent.com\/maden77\/musikq01\/main\/music\/raiso-ngapusi-tekomlaku-ft-ervinsof.mp4"
+      "url": "https://raw.githubusercontent.com/maden77/musikq01/main/music/raiso-ngapusi-tekomlaku-ft-ervinsof.mp4"
     }
+  ],
+  "sources": [
+    "https://raw.githubusercontent.com/maden77/musikq/main/playlist.json",
+    "https://raw.githubusercontent.com/maden77/musikq01/main/playlist.json",
+    "https://raw.githubusercontent.com/maden77/musikq02/main/playlist.json"
   ]
 }
